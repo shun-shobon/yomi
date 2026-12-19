@@ -26,7 +26,7 @@
 		"idb": "8.0.4",
 		"openai": "7.75.0",
 		"solid-js": "1.9.21",
-		"valibot": "1.5.0"
+		"valibot": "1.6.0"
 	},
 	"devDependencies": {
 		"@shun-shobon/oxfmt-config": "7.1.2",
