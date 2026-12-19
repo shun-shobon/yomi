@@ -12,7 +12,7 @@ workflows:
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
         - 'jdx/mise-action@v5.6.1'
-        - 'shun-shobon/easy-release@v0.3.0'
+        - 'shun-shobon/easy-release@v0.4.0'
 dependencies:
     'actions/cache@v6.1.0':
         ref: 'v6.1.0'
@@ -34,8 +34,8 @@ dependencies:
         commit: 'sha1-ea69a564b0fc6275e517b0f8e00bb1c5cb3cbedd'
         owner_id: 216188
         repo_id: 738284564
-    'shun-shobon/easy-release@v0.3.0':
-        ref: 'v0.3.0'
-        commit: 'sha1-4dd5d025b5fb6d04d5399bbcf61d7d691bda539c'
+    'shun-shobon/easy-release@v0.4.0':
+        ref: 'v0.4.0'
+        commit: 'sha1-e87e73da0014a4aef71456e372113958a160ce41'
         owner_id: 37236438
         repo_id: 1403913954
