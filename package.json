@@ -33,7 +33,7 @@
 		"@shun-shobon/oxlint-config": "7.1.2",
 		"@tsconfig/strictest": "2.0.9",
 		"happy-dom": "21.0.4",
-		"knip": "6.56.2",
+		"knip": "6.57.0",
 		"oxfmt": "0.83.0",
 		"oxlint": "1.98.0",
 		"oxlint-tsgolint": "7.0.2009",
